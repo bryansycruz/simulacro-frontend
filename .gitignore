@@ -1,0 +1,9 @@
+
+node_modules/
+
+# Logs de npm
+npm-debug.log*
+
+
+.DS_Store
+Thumbs.db
